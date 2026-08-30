@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/* `.light` overrides the brand (navy) palette below for the explicit light choice. */
+
+:root {
+  --font-heading: var(--font-baloo);
+  --font-body: var(--font-inter);
+
+  /* Brand palette - matches the hero banner artwork, this is the default look. */
+  --color-bg: #101836; /* Mitternachtsblau */
+  --color-bg-muted: #17204a; /* Tiefes Navy */
+  --color-bg-raised: #21295c; /* Dunkles Indigo */
+  --color-fg: #feefdb; /* Cremeweiß */
+  --color-fg-muted: #b6aed4;
+  --color-border: #2a3260;
+  --color-border-strong: #3c4682;
+
+  /* Brand accent (buttons, links, focus) */
+  --color-brand: #63559c; /* Lavendel */
+  --color-brand-foreground: #feefdb;
+  --color-brand-soft: #262a52;
+
+  /* Semantic accents, drawn from the same palette family */
+  --color-success: #bcccc5; /* Pastell-Mint */
+  --color-success-soft: #1b2624;
+  --color-warning: #f3c4ba; /* Pfirsich */
+  --color-warning-soft: #33241f;
+  --color-danger: #e4a0ab; /* Rosé */
+  --color-danger-soft: #33202a;
+
+  /* Named accents for buttons/badges/highlights, per the brand palette */
+  --color-accent-lavender: #7a69a7; /* Violett */
+  --color-accent-rose: #e4a0ab; /* Rosé */
+  --color-accent-berry: #ce86ac; /* Beerenrosa */
+  --color-accent-peach: #f3c4ba; /* Pfirsich */
+  --color-accent-mint: #bcccc5; /* Pastell-Mint */
+
+  /* Per-game accent - defaults to brand, overridden by [data-game] below */
+  --color-game-accent: var(--color-brand);
+  --color-game-accent-soft: var(--color-brand-soft);
+  --color-game-accent-foreground: var(--color-brand-foreground);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.5rem;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.5);
+
+  --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-brand);
+
+  /* Hero banner background, per brand guide. */
+  --hero-gradient:
+    radial-gradient(circle at 50% 100%, #e4a0ab 0%, transparent 38%),
+    linear-gradient(135deg, #101836 0%, #21295c 55%, #63559c 100%);
+}
+
+.light {
+  --color-bg: #feefdb; /* Warmes Creme */
+  --color-bg-muted: #f7e3c4;
+  --color-bg-raised: #fffaf0;
+  --color-fg: #101836; /* Dunkelblau */
+  --color-fg-muted: #4d4a72;
+  --color-border: #ecd8b6;
+  --color-border-strong: #ddc39c;
+
+  --color-brand: #63559c;
+  --color-brand-foreground: #feefdb;
+  --color-brand-soft: #eae6f5;
+
+  --color-success: #3f6b52;
+  --color-success-soft: #e3efe7;
+  --color-warning: #a9633f;
+  --color-warning-soft: #fbe9e1;
+  --color-danger: #a84a63;
+  --color-danger-soft: #fae2e8;
+
+  --color-accent-lavender: #7a69a7;
+  --color-accent-rose: #ce7f92;
+  --color-accent-berry: #ce86ac;
+  --color-accent-peach: #c98268;
+  --color-accent-mint: #4c6d5b;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 54, 0.08);
+  --shadow-md: 0 6px 16px rgba(16, 24, 54, 0.1);
+  --shadow-lg: 0 16px 40px rgba(16, 24, 54, 0.16);
+
+  --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 5px var(--color-brand);
+}
+
+/* Per-game accent tokens. Applied via data-game="<slug>" on a page wrapper. */
+[data-game="until-dawn"] {
+  --color-game-accent: #6f9be0;
+  --color-game-accent-soft: #1c2740;
+  --color-game-accent-foreground: #0c1526;
+}
+[data-game="man-of-medan"] {
+  --color-game-accent: #6fc2b5;
+  --color-game-accent-soft: #16302c;
+  --color-game-accent-foreground: #081f1b;
+}
+[data-game="little-hope"] {
+  --color-game-accent: #e5a06d;
+  --color-game-accent-soft: #3a2712;
+  --color-game-accent-foreground: #241505;
+}
+[data-game="house-of-ashes"] {
+  --color-game-accent: #dcb96e;
+  --color-game-accent-soft: #362b10;
+  --color-game-accent-foreground: #241a06;
+}
+[data-game="devil-in-me"] {
+  --color-game-accent: #e08fa0;
+  --color-game-accent-soft: #3a1c25;
+  --color-game-accent-foreground: #260d13;
+}
+[data-game="the-quarry"] {
+  --color-game-accent: #7fc98f;
+  --color-game-accent-soft: #16301e;
+  --color-game-accent-foreground: #0b1f13;
+}
+.light [data-game="until-dawn"] {
+  --color-game-accent: #3f7cd6;
+  --color-game-accent-soft: #e3edfb;
+  --color-game-accent-foreground: #ffffff;
+}
+.light [data-game="man-of-medan"] {
+  --color-game-accent: #2f8f83;
+  --color-game-accent-soft: #dff3f0;
+  --color-game-accent-foreground: #ffffff;
+}
+.light [data-game="little-hope"] {
+  --color-game-accent: #c56a2e;
+  --color-game-accent-soft: #fbe9db;
+  --color-game-accent-foreground: #ffffff;
+}
+.light [data-game="house-of-ashes"] {
+  --color-game-accent: #b8842c;
+  --color-game-accent-soft: #f8ecd4;
+  --color-game-accent-foreground: #ffffff;
+}
+.light [data-game="devil-in-me"] {
+  --color-game-accent: #a13246;
+  --color-game-accent-soft: #f7dee2;
+  --color-game-accent-foreground: #ffffff;
+}
+.light [data-game="the-quarry"] {
+  --color-game-accent: #3f8f52;
+  --color-game-accent-soft: #e1f3e4;
+  --color-game-accent-foreground: #ffffff;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
+
+  --color-bg: var(--color-bg);
+  --color-bg-raised: var(--color-bg-raised);
+  --color-bg-muted: var(--color-bg-muted);
+  --color-fg: var(--color-fg);
+  --color-fg-muted: var(--color-fg-muted);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+
+  --color-brand: var(--color-brand);
+  --color-brand-foreground: var(--color-brand-foreground);
+  --color-brand-soft: var(--color-brand-soft);
+
+  --color-success: var(--color-success);
+  --color-success-soft: var(--color-success-soft);
+  --color-warning: var(--color-warning);
+  --color-warning-soft: var(--color-warning-soft);
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+
+  --color-accent-lavender: var(--color-accent-lavender);
+  --color-accent-rose: var(--color-accent-rose);
+  --color-accent-berry: var(--color-accent-berry);
+  --color-accent-peach: var(--color-accent-peach);
+  --color-accent-mint: var(--color-accent-mint);
+
+  --color-game-accent: var(--color-game-accent);
+  --color-game-accent-soft: var(--color-game-accent-soft);
+  --color-game-accent-foreground: var(--color-game-accent-foreground);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-full: var(--radius-full);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-safe-fade {
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease;
+  }
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  color-scheme: dark;
+}
+html.light {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), var(--font-body), sans-serif;
+}
+
+/* Visible, high-contrast focus ring for keyboard users on every interactive element. */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}
+
+/* Respect prefers-reduced-motion globally for any animation/transition. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  background: var(--color-brand);
+  color: var(--color-brand-foreground);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+.bg-hero {
+  background: var(--hero-gradient);
+}

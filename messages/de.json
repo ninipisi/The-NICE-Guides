@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "siteName": "The NICE Guides",
+    "tagline": "Gemütliche Guides für narrative Horror-Adventures",
+    "defaultDescription": "Liebevoll gepflegte Guides, Trophäen-Übersichten und Entscheidungshilfen zu Until Dawn, The Dark Pictures Anthology und The Quarry."
+  },
+  "nav": {
+    "mainNavigation": "Hauptnavigation",
+    "skipToContent": "Zum Inhalt springen",
+    "home": "Startseite",
+    "games": "Spiele",
+    "guides": "Guides",
+    "guestbook": "Gästebuch",
+    "about": "Über diese Seite",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "language": "Sprache",
+    "languageDe": "Deutsch",
+    "languageEn": "Englisch",
+    "theme": "Darstellung",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "themeSystem": "System"
+  },
+  "common": {
+    "loading": "Wird geladen …",
+    "error": "Etwas ist schiefgelaufen.",
+    "retry": "Erneut versuchen",
+    "close": "Schließen",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "save": "Speichern",
+    "back": "Zurück",
+    "readMore": "Mehr erfahren",
+    "demoLabel": "Demo-Inhalt",
+    "placeholderLabel": "Platzhalter",
+    "comingSoon": "– Demnächst verfügbar –",
+    "yes": "Ja",
+    "no": "Nein",
+    "required": "Pflichtfeld",
+    "optional": "optional"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Willkommen bei The NICE Guides",
+      "title": "Guides, die deine Entscheidungen begleiten",
+      "subtitle": "Übersichtliche Guide-Anlaufstelle erstellt von einer Person, die alle Enden gesehen hat.",
+      "ctaPrimary": "Spiele entdecken",
+      "ctaSecondary": "Gästebuch besuchen"
+    },
+    "gamesSection": {
+      "title": "Alle Spiele",
+      "subtitle": "Sechs Geschichten voller Entscheidungen, Freundschaften und Jump-Scares."
+    },
+    "searchSection": {
+      "title": "Guides finden",
+      "subtitle": "Suche nach Spiel, Kategorie, Plattform oder Schwierigkeitsgrad."
+    },
+    "guidesSection": {
+      "title": "Neue & beliebte Guides",
+      "subtitle": "Sobald Guides veröffentlicht sind, erscheinen sie hier zuerst.",
+      "emptyTitle": "Noch keine Guides veröffentlicht",
+      "emptyBody": "Diese Fläche ist für kommende Guides vorbereitet. Schau bald wieder vorbei!"
+    },
+    "progressSection": {
+      "title": "Dein Fortschritt bleibt bei dir",
+      "body": "Wenn du Schritte in einem Guide abhakst, speichern wir das ausschließlich lokal in deinem Browser – ganz ohne Konto. Löschst du deine Browserdaten, geht der Fortschritt verloren."
+    },
+    "kofiSection": {
+      "title": "Unterstütze meinen nächsten Guide",
+      "body": "Mit einer kleinen Spende auf Ko-fi hilfst du mir, weitere Guides zu schreiben. Hast du einen Spielewunsch? Schreib ihn gerne ins Gästebuch!"
+    },
+    "guestbookSection": {
+      "title": "Hinterlasse eine Nachricht",
+      "body": "Im Gästebuch kannst du dich bedanken, Feedback geben oder einfach Hallo sagen.",
+      "cta": "Zum Gästebuch"
+    }
+  },
+  "search": {
+    "label": "Guides und Spiele durchsuchen",
+    "placeholder": "z. B. „Trophäen“, „Kapitel 3“, „Nintendo Switch“ …",
+    "filtersTitle": "Filter",
+    "gameLabel": "Spiel",
+    "platformLabel": "Plattform",
+    "guideTypeLabel": "Guide-Typ",
+    "difficultyLabel": "Schwierigkeitsgrad",
+    "languageLabel": "Sprache",
+    "anyOption": "Alle",
+    "completionLabel": "Mein Fortschritt",
+    "completionAny": "Alle",
+    "completionNotStarted": "Nicht begonnen",
+    "completionInProgress": "In Bearbeitung",
+    "completionCompleted": "Abgeschlossen",
+    "allGames": "Alle Spiele",
+    "resetAll": "Alle Filter zurücksetzen",
+    "resetOne": "Filter „{label}“ entfernen",
+    "resultsCount": "{count, plural, =0 {Keine Ergebnisse} one {# Ergebnis} other {# Ergebnisse}}",
+    "noResultsTitle": "Keine Guides gefunden",
+    "noResultsBody": "Versuche es mit einem anderen Suchbegriff oder setze die Filter zurück."
+  },
+  "games": {
+    "pageTitle": "Alle Spiele",
+    "pageSubtitle": "Wähle ein Spiel, um Details, Charaktere und passende Guides zu sehen.",
+    "viewGame": "Spielseite ansehen",
+    "coverPlaceholderAlt": "Cover-Platzhalter für {title}",
+    "trailerPlaceholderTitle": "Kein Trailer verlinkt",
+    "trailerPlaceholderBody": "Für dieses Spiel ist noch keine offizielle Trailer-ID hinterlegt.",
+    "fields": {
+      "releaseDate": "Erscheinungsdatum",
+      "platforms": "Plattformen",
+      "developer": "Entwickler",
+      "publisher": "Publisher",
+      "playtime": "Ungefähre Spielzeit",
+      "difficulty": "Vorgeschlagener Schwierigkeitsgrad",
+      "ageRating": "Altersfreigabe",
+      "characters": "Wichtige Charaktere",
+      "relationships": "Beziehungen im Überblick",
+      "trophies": "Trophäen & Erfolge",
+      "contentWarnings": "Inhaltswarnungen",
+      "guides": "Guides zu diesem Spiel"
+    },
+    "trophies": {
+      "platinum": "Platin",
+      "gold": "Gold",
+      "silver": "Silber",
+      "bronze": "Bronze",
+      "count": "{count} Trophäen"
+    },
+    "difficultyLevels": {
+      "casual": "Entspannt",
+      "standard": "Standard",
+      "challenging": "Herausfordernd"
+    },
+    "contentWarningsIntro": "Dieses Spiel enthält Themen, die manche Personen belasten könnten.",
+    "showContentWarnings": "Inhaltswarnungen anzeigen",
+    "hideContentWarnings": "Inhaltswarnungen verbergen",
+    "noGuidesYet": "Für dieses Spiel sind noch keine Guides veröffentlicht."
+  },
+  "guides": {
+    "pageTitle": "Alle Guides",
+    "pageSubtitle": "Durchsuche alle Guides oder filtere nach Spiel, Plattform, Typ und Schwierigkeitsgrad.",
+    "categories": {
+      "walkthrough": "Komplettlösung",
+      "trophy-guide": "Trophäen-Guide",
+      "collectibles": "Sammelobjekte",
+      "choices": "Entscheidungshilfe",
+      "characters": "Charaktere",
+      "other": "Sonstiges"
+    }
+  },
+  "guideDetail": {
+    "demoBadge": "Demo-Guide zur Veranschaulichung",
+    "tocTitle": "Inhaltsverzeichnis",
+    "chapterLabel": "Kapitel {number}",
+    "stepLabel": "Schritt {number}",
+    "optionalBadge": "Optional",
+    "warningBadge": "Warnhinweis",
+    "prerequisitesTitle": "Voraussetzungen",
+    "estimatedDuration": "Geschätzte Dauer",
+    "downloadsTitle": "Downloads",
+    "sourcesTitle": "Quellen",
+    "lastUpdated": "Zuletzt aktualisiert am {date}",
+    "difficulty": "Schwierigkeitsgrad",
+    "category": "Kategorie",
+    "platform": "Plattform",
+    "allPlatforms": "Alle Plattformen"
+  },
+  "progress": {
+    "title": "Dein Fortschritt",
+    "stepsCompleted": "{done} von {total} Schritten erledigt",
+    "percentLabel": "{percent}% abgeschlossen",
+    "reset": "Fortschritt zurücksetzen",
+    "resetConfirmTitle": "Fortschritt wirklich zurücksetzen?",
+    "resetConfirmBody": "Alle abgehakten Schritte in diesem Guide werden entfernt. Das kann nicht rückgängig gemacht werden.",
+    "resetConfirmAction": "Ja, zurücksetzen",
+    "privacyNote": "Dein Fortschritt wird ausschließlich lokal in diesem Browser gespeichert und nicht an unseren Server übertragen. Beim Löschen der Browserdaten geht er verloren."
+  },
+  "spoiler": {
+    "hiddenLabel": "Spoiler verborgen",
+    "showButton": "Spoiler anzeigen",
+    "hideButton": "Spoiler wieder verbergen",
+    "showAllButton": "Alle Spoiler auf dieser Seite anzeigen",
+    "hideAllButton": "Alle Spoiler wieder verbergen",
+    "imageAlt": "Spoiler-Bild verborgen",
+    "warning": "Dieser Bereich enthält Spoiler."
+  },
+  "guestbook": {
+    "pageTitle": "Gästebuch",
+    "intro": "Hinterlasse eine Nachricht für andere Besucherinnen und Besucher. Neue Beiträge werden vor der Veröffentlichung geprüft.",
+    "rulesLink": "Gästebuchregeln lesen",
+    "privacyLink": "Datenschutzhinweis lesen",
+    "form": {
+      "title": "Neuen Beitrag schreiben",
+      "displayNameLabel": "Anzeigename",
+      "subjectLabel": "Betreff",
+      "messageLabel": "Nachricht",
+      "consentNameLabel": "Ich bin einverstanden, dass mein Anzeigename gespeichert und veröffentlicht wird.",
+      "consentRulesLabel": "Ich habe die Gästebuchregeln und den Datenschutzhinweis gelesen und stimme zu.",
+      "honeypotLabel": "Bitte leer lassen",
+      "submit": "Beitrag absenden",
+      "submitting": "Wird gesendet …",
+      "successTitle": "Danke für deinen Beitrag!",
+      "successBody": "Dein Beitrag wurde übermittelt und wird geprüft, bevor er öffentlich sichtbar wird.",
+      "errorSummaryTitle": "Bitte behebe folgende Fehler:",
+      "errorTitle": "Beitrag konnte nicht gesendet werden",
+      "genericError": "Bitte versuche es später erneut.",
+      "editor": {
+        "bold": "Fett",
+        "italic": "Kursiv",
+        "underline": "Unterstrichen",
+        "bulletList": "Aufzählung",
+        "orderedList": "Nummerierte Liste",
+        "link": "Link einfügen",
+        "linkPrompt": "Ziel-URL eingeben",
+        "emoji": "Emoji einfügen",
+        "clearFormatting": "Formatierung entfernen",
+        "placeholder": "Was möchtest du uns mitteilen?"
+      },
+      "validation": {
+        "displayNameRequired": "Bitte gib einen Anzeigenamen ein.",
+        "displayNameTooLong": "Der Anzeigename darf höchstens {max} Zeichen lang sein.",
+        "subjectTooLong": "Der Betreff darf höchstens {max} Zeichen lang sein.",
+        "messageRequired": "Bitte gib eine Nachricht ein.",
+        "messageTooLong": "Die Nachricht darf höchstens {max} Zeichen lang sein.",
+        "consentRulesRequired": "Bitte bestätige, dass du die Regeln gelesen hast."
+      }
+    },
+    "list": {
+      "title": "Bisherige Beiträge",
+      "emptyTitle": "Noch keine Beiträge",
+      "emptyBody": "Sei die erste Person, die einen Eintrag hinterlässt!",
+      "loading": "Beiträge werden geladen …",
+      "error": "Beiträge konnten nicht geladen werden.",
+      "loadMore": "Weitere Beiträge laden",
+      "postedOn": "Veröffentlicht am {date}",
+      "anonymousLabel": "Anonym",
+      "pendingNotice": "Neue Beiträge erscheinen erst hier, nachdem sie geprüft wurden."
+    },
+    "report": {
+      "button": "Melden",
+      "label": "Diesen Beitrag melden (bald verfügbar)"
+    }
+  },
+  "admin": {
+    "loginTitle": "Admin-Anmeldung",
+    "loginSubtitle": "Nur für die Website-Administration.",
+    "emailLabel": "E-Mail-Adresse",
+    "passwordLabel": "Passwort",
+    "loginButton": "Anmelden",
+    "loginError": "Anmeldung fehlgeschlagen. Bitte E-Mail und Passwort prüfen.",
+    "logout": "Abmelden",
+    "dashboardTitle": "Gästebuch-Moderation",
+    "statusFilterLabel": "Status",
+    "statusAll": "Alle",
+    "statusPending": "Ausstehend",
+    "statusApproved": "Freigegeben",
+    "statusRejected": "Abgelehnt",
+    "searchLabel": "Beiträge durchsuchen",
+    "approve": "Freigeben",
+    "reject": "Ablehnen",
+    "approveConfirmTitle": "Beitrag freigeben?",
+    "approveConfirmBody": "Der Beitrag wird danach öffentlich im Gästebuch sichtbar.",
+    "rejectConfirmTitle": "Beitrag ablehnen?",
+    "rejectConfirmBody": "Der Beitrag bleibt dauerhaft unsichtbar für Besucherinnen und Besucher.",
+    "actionSuccessApprove": "Beitrag wurde freigegeben.",
+    "actionSuccessReject": "Beitrag wurde abgelehnt.",
+    "actionError": "Aktion konnte nicht ausgeführt werden.",
+    "noEntries": "Keine Beiträge in dieser Ansicht."
+  },
+  "about": {
+    "title": "Über diese Seite",
+    "intro": "The NICE Guides ist ein privates Fan-Projekt für Guides zu meinen Lieblingsspielen.",
+    "paragraph1": "Die Website steht in keiner Verbindung zu den Entwicklerinnen, Publishern oder Rechteinhabern der vorgestellten Spiele. Alle Marken und Titel gehören ihren jeweiligen Eigentümerinnen und Eigentümern.",
+    "paragraph2": "Guides entstehen nach und nach als Hobbyprojekt. Bis dahin zeigen Platzhalter, wie fertige Inhalte später aussehen werden.",
+    "contactTitle": "Kontakt & Mitmachen",
+    "contactBody": "Rückmeldungen sind im Gästebuch jederzeit willkommen."
+  },
+  "legal": {
+    "placeholderNotice": "Dies ist ein rechtlicher Platzhaltertext. Er ersetzt keine rechtliche Beratung und muss vor der Veröffentlichung der Website durch fachkundige Personen geprüft und vervollständigt werden.",
+    "impressum": {
+      "title": "Impressum",
+      "body": "Hier stehen später die gesetzlich vorgeschriebenen Anbieterangaben (Name, Anschrift, Kontakt, ggf. Vertretungsberechtigte, Registereintrag, Umsatzsteuer-ID)."
+    },
+    "datenschutz": {
+      "title": "Datenschutz",
+      "body": "Hier folgt später eine vollständige Datenschutzerklärung gemäß DSGVO, u. a. zu Supabase als Auftragsverarbeiter, dem Gästebuch, Cookies und dem lokal gespeicherten Guide-Fortschritt."
+    },
+    "guestbookRules": {
+      "title": "Gästebuchregeln",
+      "intro": "Damit das Gästebuch ein freundlicher Ort bleibt, gilt Folgendes:",
+      "rule1": "Sei respektvoll – keine Beleidigungen, Hassrede oder Diskriminierung.",
+      "rule2": "Keine Werbung, kein Spam, keine Links zu fragwürdigen Seiten.",
+      "rule3": "Keine personenbezogenen Daten Dritter veröffentlichen.",
+      "rule4": "Beiträge werden vor Veröffentlichung geprüft und können ohne Angabe von Gründen abgelehnt werden.",
+      "rule5": "Markiere Spoiler zu Guides oder Spielverläufen deutlich im Text."
+    },
+    "sources": {
+      "title": "Quellen & Bildnachweise",
+      "body": "Sobald reale Bild- und Trailer-Quellen ergänzt werden, werden sie hier mit Quellenangabe aufgeführt."
+    }
+  },
+  "footer": {
+    "navigationTitle": "Navigation",
+    "legalTitle": "Rechtliches",
+    "sourcesTitle": "Quellen",
+    "copyright": "© {year} The NICE Guides. Kein offizielles Angebot der jeweiligen Spielehersteller.",
+    "disclaimer": "Alle Spieletitel, Charakternamen und Marken gehören ihren jeweiligen Rechteinhabern."
+  },
+  "kofi": {
+    "supportLabel": "Unterstütze The NICE Guides auf Ko-fi",
+    "ariaLabel": "The NICE Guides auf Ko-fi unterstützen (öffnet in neuem Tab)"
+  },
+  "errors": {
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundBody": "Die angeforderte Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zurück zur Startseite"
+  }
+}

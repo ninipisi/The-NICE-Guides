@@ -4,6 +4,7 @@ import { Baloo_2, Inter } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { Analytics } from "@vercel/analytics/next";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider, themeInitScript } from "@/components/layout/ThemeProvider";
 import { ToastProvider } from "@/components/ui/Toast";
@@ -93,6 +94,7 @@ export default async function LocaleLayout({
             </ToastProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   );
